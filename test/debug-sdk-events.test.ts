@@ -217,7 +217,7 @@ describe("debug-sdk-events maintainer probe", () => {
 		expect(help.stdout).toContain("run.stream()");
 		expect(help.stdout).toContain("onDelta");
 		expect(help.stdout).toContain("onStep");
-		expect(help.stdout).toContain("https://cursor.com/docs/sdk/typescript");
+		expect(help.stdout).toContain("https://docs.grok.com/build/agents-window/sdk/typescript");
 	});
 
 	it("fails fast on missing prompt and missing api key without printing secrets", () => {

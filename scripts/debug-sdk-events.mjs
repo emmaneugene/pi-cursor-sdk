@@ -80,7 +80,7 @@ Safety:
   - Default artifact root is outside the repo (/tmp/...).
   - ${RAW_PROBE_ARTIFACT_WARNING}
   - Verify Cursor SDK behavior against the installed @cursor/sdk package and/or
-    https://cursor.com/docs/sdk/typescript before drawing integration conclusions.`);
+    https://docs.grok.com/build/agents-window/sdk/typescript before drawing integration conclusions.`);
 }
 
 const fail = createScriptFail("debug-sdk-events");

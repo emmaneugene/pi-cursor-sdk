@@ -4,6 +4,8 @@ A pi provider extension that lets pi use Cursor models through the local `@curso
 
 This is a maintained fork of [fitchmultz/pi-cursor-sdk](https://github.com/fitchmultz/pi-cursor-sdk)
 
+Cursor is now [Grok Build](https://grok.com/news/cursor-is-now-grok-build). The SDK keeps its published names (`@cursor/sdk`, the `Cursor` namespace, `CURSOR_API_KEY`, `.cursor/`), so this extension keeps the `cursor` provider ID, `cursor/...` model IDs, and the `Cursor` entry in `/login`.
+
 Use this extension if you primarily use Cursor models inside pi and want Cursor's SDK agent loop preserved while pi adds native model selection, auth, thinking/context controls, session behavior, replay UI, and optional pi tool bridging.
 
 ## Why use this instead of an OpenAI-compatible Cursor endpoint?
@@ -97,7 +99,7 @@ pi -ne --approve -e . --model cursor/grok-4.6
 
 `pi-cursor-sdk` passes an explicit API key to the Cursor SDK. It does **not** reuse Cursor Agent CLI login, Cursor Desktop login, or Cursor subscription/OAuth state shown by `agent status`.
 
-Use either a user API key from Cursor Dashboard → API Keys or a service account API key from Team settings. Team Admin API keys are not supported by the Cursor SDK. Then configure the key with one of the methods below.
+Use either a user API key from [Grok Dashboard → API Keys](https://grok.com/dashboard/api-keys) or a service account API key from [Team settings](https://grok.com/dashboard/workspace-settings). Team Admin API keys are not supported by the Cursor SDK. Then configure the key with one of the methods below.
 
 Preferred setup:
 

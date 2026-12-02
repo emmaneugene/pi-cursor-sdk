@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Changed
+
+- Note the Cursor to Grok Build rename in the README, point API key creation at the Grok Dashboard, and move SDK docs links to `docs.grok.com`. The SDK keeps its names, so the `cursor` provider and model IDs are unchanged.
+
 ## 0.6.1 - 2026-11-26
 
 ### Fixed
